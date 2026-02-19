@@ -1,0 +1,23 @@
+# Build artifacts
+/target/
+target/
+commander/
+/commander/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug
+*.pdb
+
+# Recordings (runtime output)
+/recordings/
