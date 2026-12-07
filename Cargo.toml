@@ -2,10 +2,21 @@
 name = "oa_sip"
 version = "0.1.0"
 edition = "2021"
-description = "Passive VoIP Recorder - SIP/RTP call capture and WAV recording"
+license = "MIT"
+repository = "https://github.com/oaonuraksoy/oa_sip_recorder"
+description = "Passive VoIP Recorder - SIP/RTP call capture, telemetry analysis, and WAV recording"
+
+[features]
+default = ["live-capture"]
+live-capture = ["dep:pcap"]
+
+[[bin]]
+name = "oa_sip"
+path = "src/main.rs"
+required-features = ["live-capture"]
 
 [dependencies]
-pcap = "2.2"
+pcap = { version = "2.2", optional = true }
 etherparse = "0.16"
 tokio = { version = "1", features = ["full"] }
 hound = "3.5"

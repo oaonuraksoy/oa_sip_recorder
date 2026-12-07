@@ -21,3 +21,13 @@ desktop.ini
 
 # Recordings (runtime output)
 /recordings/
+
+# Agent tooling & local operational artifacts
+.agents/
+.agent/
+.claude/
+.gemini/
+.cursor/
+.local-ops/
+CONTEXT.md
+*.bak
